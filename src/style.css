@@ -1,3 +1,16 @@
+body {
+  margin: 0;
+}
+
+:root {
+  --hue: 240;
+  --color-changer-blue: hsl(var(--hue), 100%, 30%);
+  --color-changer-gray: hsl(var(--hue), 0%, 50%);
+  --color-changer-lgray: hsl(var(--hue), 0%, 83%);
+  --color-changer-dturquoise: hsl(var(--hue), 100%, 41%);
+  --color-changer-thehead: hsl(var(--hue), 43%, 64%);
+}
+
 #nyheader {
   margin-top: 30px;
   padding-left: 20px;
@@ -25,10 +38,10 @@
 }
 
 #aspitlink {
-  color: darkturquoise;
+  color: var(--color-changer-dturquoise);
   text-align: center;
-  border-top: 1px solid 7ACAC7;
-  background-color: #006699;
+  border-top: 1px solid var(--color-changer-thehead);
+  background-color: var(--color-changer-blue);
   margin-top: 0px;
   text-decoration: none;
   padding-top: 2px;
@@ -42,7 +55,7 @@
   text-decoration: none;
   list-style: none;
   padding: 0;
-  background: #006699;
+  background: var(--color-changer-blue);
   padding-top: 10px;
   padding-bottom: 5px;
   margin-top: 0px;
@@ -51,7 +64,7 @@
 #list a {
   text-decoration: none;
   margin-right: 10px;
-  color: lightgray;
+  color: var(--color-changer-lgray);
 }
 
 #list li:not(:last-child)::after {
@@ -61,7 +74,7 @@
 .nyimage {
   display: flex;
   justify-content: space-between;
-  background-color: gray;
+  background-color: var(--color-changer-gray);
 }
 
 .nyimage img {
@@ -69,7 +82,7 @@
 }
 
 #titleheader {
-  color: #7ACAC7;
+  color: var(--color-changer-thehead);
   font-family: sans-serif;
   font-size:40px;
 
@@ -77,4 +90,12 @@
 
 #nav1 {
   display: flex;
+  justify-content: space-between;
+  background-color: var(--color-changer-blue);
+  height: 35px;
 }
+
+#flagimage {
+  margin: auto left;
+}
+
