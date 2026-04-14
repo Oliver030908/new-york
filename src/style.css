@@ -2,8 +2,11 @@ body {
   margin: 0;
 }
 
-:root {
-  --hue: 240;
+:root {  
+  --huee-changer1: 240;
+  --huee-changer2: 120;
+  --huee-changer3: 60;
+  --hue: var(--huee-changer1);
   --color-changer-blue: hsl(var(--hue), 100%, 30%);
   --color-changer-gray: hsl(var(--hue), 0%, 50%);
   --color-changer-lgray: hsl(var(--hue), 0%, 83%);
